@@ -1,0 +1,14 @@
+django==5.1.2
+psycopg2-binary==2.9.10
+python-environ==0.4.54
+drf-yasg==1.21.8
+djangorestframework-simplejwt==5.5.1
+djangorestframework==3.15.2
+elasticsearch==9.1.1
+django-elasticsearch-dsl==9.0
+django-filter==25.1
+django-cors-headers==4.6.0
+django-redis==5.4.0
+redis==5.0.1
+flower==2.0.1
+Pillow==11.0.0
